@@ -7,6 +7,8 @@ It is a charting and data-handling project, not a trading system: no
 entry/exit logic, no backtesting, no broker connection, and no financial
 advice. It uses public/free data only.
 
+![Market dashboard chart](dashboard.svg)
+
 ## Features
 
 - **Heikin Ashi candles** computed from daily OHLC bars
